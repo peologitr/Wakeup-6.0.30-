@@ -1,2 +1,2 @@
-# Wakeup-6.0.30-
-wakeup无广告备份IPA
+# Wakeup-6.0.30
+无广告备份
